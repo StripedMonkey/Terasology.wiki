@@ -21,11 +21,19 @@ The first things that you will need to do is set up the environment with the plu
 [IMAGE of default setup]
 You can use any MIDI device to play while recording to create the music.
 
-###Examples
- Examples go here
-
 ##Exporting 
 In order to export from LMMS hit `Ctrl + E` and save the exported file as an .ogg while it is not required it is preferred that the option "export as loop (Remove end silence)" be used to reduce the file size. Without this there will be a small amount of silence at the end of the clip that will continue to play even if no sound is actually being played.
+
+#Adding assets to the game
+##Putting them in the folder
+When you create a module there will be an assets folder with a `sounds` and `music` folder. Put your assets in the corresponding folder. Make sure that they have the correct file extension. 
+
+##Hearing it in game.
+Once in the correct folder you can call them using a call like this:
+`audiomanager.playSound(Assets.getSound("MagicalMusic:Tune").get());`
+
+##Example(s)
+[Command playing](https://youtu.be/C7xDOMuHOxI)
 
 ##More on LMMS
 Github: https://github.com/LMMS/lmms
