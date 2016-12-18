@@ -16,6 +16,12 @@ https://lmms.io/download/
 
 ##Creating Music
 LMMS is fairly easy to get started on creating music. 
+The first things that you will need to do is set up the environment with the plugins that you will want for the music that you will be creating. You can find a list of *Tested* plugins [here](http://lmms.io/wiki/index.php?title=Tested_VSTs), these are very useful however some do cost money. If you do not have any that you know you want then the default VSTs/Plugins work perfectly fine.
+
+
+
+##Exporting 
+In order to export from LMMS hit `Ctrl + E` and save the exported file as an .ogg while it is not required it is preferred that the option "export as loop (Remove end silence)" be used to reduce the file size. Without this there will be a small amount of silence at the end of the clip that will continue to play even if no sound is actually being played.
 
 ##More on LMMS
 Github: https://github.com/LMMS/lmms
