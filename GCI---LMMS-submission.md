@@ -20,7 +20,7 @@ https://lmms.io/download/
 ##Getting started
 LMMS is fairly easy to get started on creating audio. 
 The first things that you will need to do is set up the environment with the plugins that you will want for the music that you will be creating. You can find a list of *Tested* plugins [here](http://lmms.io/wiki/index.php?title=Tested_VSTs), these are very useful however some do cost money. If you do not have any that you know you want then the default VSTs/Plugins work perfectly fine.
-[IMAGEDefault](default.png)
+[IMAGEDefault](lmmsdefault.png)
 You can use any MIDI device to play while recording to create the sound effects.
 
 ##Exporting 
