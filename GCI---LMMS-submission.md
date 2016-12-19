@@ -1,3 +1,4 @@
+![LMMS](https://lmms.io/lsp/download_file.php?file=7286&name=icon.png)
 # LMMS
 LMMS is an open source, multi-platform Audio Workstation that is used to create music and sound effects for basically anything you need.
 
@@ -10,11 +11,12 @@ Depending on your distribution you may install it through your package manager. 
 or
 
 ```sudo pacman -S lmms```
+
 etc.
 ###For Mac and Windows
 https://lmms.io/download/
 
-#Creating Music
+#Creating Audio
 ##Getting started
 LMMS is fairly easy to get started on creating music. 
 The first things that you will need to do is set up the environment with the plugins that you will want for the music that you will be creating. You can find a list of *Tested* plugins [here](http://lmms.io/wiki/index.php?title=Tested_VSTs), these are very useful however some do cost money. If you do not have any that you know you want then the default VSTs/Plugins work perfectly fine.
