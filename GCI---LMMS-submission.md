@@ -24,7 +24,9 @@ The first things that you will need to do is set up the environment with the plu
 You can use any MIDI device to play while recording to create the sound effects.
 
 ##Some buttons you will want to know
-
+* `CTRL + E` Export
+* Clicking on the name of one of the tracks opens the mixer for that.
+* The Button on the top of the bar on the left side opens up the instruments panel. In here is where all the plugins will be.
 
 ##Exporting 
 In order to export from LMMS hit `Ctrl + E` and save the exported file as an .ogg while it is not required it is preferred that the option "export as loop (Remove end silence)" be used to reduce the file size. Without this there will be a small amount of silence at the end of the clip that will continue to play even if no sound is actually being played.
